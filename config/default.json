@@ -1,0 +1,8 @@
+{
+  "voxel_size": 0.005,
+  "normal_radius": 0.01,
+  "icp_max_distance": 0.02,
+  "icp_iterations": 50,
+  "plane_threshold": 0.01,
+  "plane_iterations": 1000
+}
